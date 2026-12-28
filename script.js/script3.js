@@ -2,7 +2,7 @@ const passwordBtn = document.getElementById("passwordBtn");
 const showBtn = document.getElementById("showBtn");
 
 let isHide=false;
-showBtn.addEventListener("click", () => {
+showBtn.onclick = () => {
     isHide=!isHide;
     if(isHide){
 
