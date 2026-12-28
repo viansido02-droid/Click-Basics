@@ -2,7 +2,7 @@ const message = document.getElementById("message");
 const sayBtn = document.getElementById("sayBtn");
 const input = document.getElementById("input");
 
-sayBtn.addEventListener("click", () => {
+sayBtn.onclick = () => {
     
     message.textContent= "Hello;" ;
     message.textContent= "Hello; "+ input.value ;
