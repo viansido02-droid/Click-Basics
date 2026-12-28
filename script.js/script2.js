@@ -13,7 +13,7 @@
  const color4 = document.querySelector('.color4');
 
 let isDark=false;
- toggleBtn.addEventListener('click',() =>{
+ toggleBtn.onclick = () =>{
     isDark=!isDark;
     if(isDark) {
 
