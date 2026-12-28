@@ -4,18 +4,18 @@ const minusBtn = document.getElementById("minusBtn");
 const counterBtn = document.getElementById("counterBtn");
 
 let count=0;
-plusBtn.addEventListener("click", () => {
+plusBtn.onclick = () => {
 
   count++
 counterBtn.textContent=count;
 });
 
-resetBtn.addEventListener("click", () => {
+resetBtn.onclick = () => {
   
 counterBtn.textContent=0;
 });
 
-minusBtn.addEventListener("click", () => {
+minusBtn.onclick = () => {
 
   count--;
 counterBtn.textContent=count;
