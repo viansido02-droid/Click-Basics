@@ -4,7 +4,7 @@ const text = document.getElementById("text");
 
 let liked = false;
 
-likebtn.addEventListener("click", () => {
+likebtn.onclick = () => {
   liked = !liked;
   if (liked) {
     likebtn.classList.replace("bg-white", "bg-[#FDE8E8]");
